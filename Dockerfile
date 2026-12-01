@@ -13,11 +13,9 @@ RUN apt-get update \
         ca-certificates \
         gnupg \
         dirmngr \
-    && gpg --batch --keyserver keyserver.ubuntu.com \
-        --recv-key 95C0FAF38DB3CCAD0C080A7BDC78B2DDEABC47B7 \
-    && gpg --batch --armor --export 95C0FAF38DB3CCAD0C080A7BDC78B2DDEABC47B7 \
-        > /etc/apt/trusted.gpg.d/cran_debian_key.asc \
-    && echo "deb http://cloud.r-project.org/bin/linux/debian bookworm-cran46/" \
+    && curl -fsSL "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x0E75B7BDD6FED4D6" \
+        -o /etc/apt/trusted.gpg.d/cran_debian_key.asc \
+    && echo "deb https://cloud.r-project.org/bin/linux/debian bookworm-cran46/" \
         > /etc/apt/sources.list.d/cran-r.list \
     && apt-get update \
     && apt-get install -y --no-install-recommends \
