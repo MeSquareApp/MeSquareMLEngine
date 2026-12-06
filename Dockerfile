@@ -42,7 +42,8 @@ COPY config ./config
 COPY src ./src
 COPY sql ./sql
 COPY supabase ./supabase
+COPY artifacts ./artifacts
 
 EXPOSE 8000
 
-CMD ["uv", "run", "fastapi", "run", "app.py", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["sh", "-c", "uv run fastapi run app.py --host 0.0.0.0 --port ${PORT:-8000}"]

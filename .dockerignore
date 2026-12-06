@@ -17,4 +17,7 @@ agent-tools
 *.md
 !README.md
 .DS_Store
-artifacts
+artifacts/*
+!artifacts/quantile/
+artifacts/quantile/*
+!artifacts/quantile/20261104T1154Z/

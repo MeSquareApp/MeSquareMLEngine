@@ -53,5 +53,8 @@ ENV/
 env.bak/
 venv.bak/
 
-# Trained model artifacts
-artifacts/
+# Trained model artifacts (track only the active production quantile bundle)
+artifacts/*
+!artifacts/quantile/
+artifacts/quantile/*
+!artifacts/quantile/20261104T1154Z/
