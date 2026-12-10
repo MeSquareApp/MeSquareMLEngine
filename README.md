@@ -8,7 +8,7 @@ Quantile biomarker prediction service for MeSquare. Trains LightGBM quantile mod
 uv sync
 ```
 
-Copy `.env` with at least `DATABASE_URL` (and `NHANES_STORAGE_BASE_URL` for ingest). Prediction serving only needs trained artifacts under `artifacts/quantile/`.
+Create `.env` with at least `DATABASE_URL` (and `NHANES_STORAGE_BASE_URL` for ingest). Prediction serving only needs trained artifacts under `artifacts/quantile/`.
 
 ## Import NHANES data
 
