@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Map NHANES transport files to Postgres tables and Python values.
+
 """Map NHANES transport files to Postgres tables and Python values."""
 
 import math

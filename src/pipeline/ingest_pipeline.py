@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Load NHANES cycle L files and rebuild the training tables.
+
 """Load NHANES cycle L files and rebuild the training tables."""
 
 from config.settings import Settings, settings

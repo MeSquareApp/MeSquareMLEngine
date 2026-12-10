@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Log-normal band math: quantiles, lab values, and widening over time.
+
 """Log-normal bands: from quantiles, from a lab, and how they widen with time."""
 
 from __future__ import annotations

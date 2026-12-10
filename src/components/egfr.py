@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Race-free CKD-EPI 2021 estimated glomerular filtration rate (vectorized).
+
 """Race-free CKD-EPI 2021 estimated glomerular filtration rate.
 
 PREVENT was derived with the 2021 equation, so both the prior's eGFR target and the

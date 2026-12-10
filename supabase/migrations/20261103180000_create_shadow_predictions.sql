@@ -1,3 +1,6 @@
+-- The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+-- Migration: create the ml.shadow_predictions table for shadow-mode wearable bands.
+
 -- Wearable-adjusted predictions computed in shadow mode. They are never served or
 -- fed to PREVENT until the analyte's wearable stage is activated; this table is the
 -- evidence for that decision. One row per user, analyte, mode, day and input hash.

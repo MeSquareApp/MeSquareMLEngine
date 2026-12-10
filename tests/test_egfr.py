@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Unit tests for the CKD-EPI 2021 eGFR equation.
+
 import numpy as np
 import pandas as pd
 import polars as pl

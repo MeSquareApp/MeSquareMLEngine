@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Judge the lab stage by simulation and write the activation registry.
+
 """Judge the lab stage by simulation and write the activation registry."""
 
 from __future__ import annotations

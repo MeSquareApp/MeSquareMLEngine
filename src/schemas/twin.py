@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Request and response bodies for POST /v1/twin/state.
+
 """Request and response bodies for POST /v1/twin/state."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Feature preparation shared by training and inference.
+
 """Feature preparation shared by training and inference."""
 
 from __future__ import annotations

@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# 30- and 90-day wearable feature windows with coverage checks.
+
 """Wearable feature windows: 30- and 90-day summaries of each daily metric.
 
 Each window ending at as_of gets the mean, SD, Theil-Sen slope per day and the share

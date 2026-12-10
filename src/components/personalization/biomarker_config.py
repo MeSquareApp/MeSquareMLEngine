@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Published within-person variation and drift constants for each modelled biomarker.
+
 """Within-person variation of each modelled biomarker. Tune here, nowhere else.
 
 measurement_cv is the total CV of one measurement, sqrt(CV_I^2 + CV_A^2):

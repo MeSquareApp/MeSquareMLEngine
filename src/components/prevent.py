@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# AHA PREVENT 10-year risk computed via the official AHAprevent R package (rpy2).
+
 """AHA PREVENT 10-year risk, computed by the official AHA R package.
 
 All risk numbers come from `AHAprevent::prevent_base()` (AHA-DS-Analytics/PREVENT,

@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Persist and load trained quantile model bundles.
+
 """Persist and load trained quantile model bundles."""
 
 from __future__ import annotations

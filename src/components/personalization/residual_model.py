@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Wearable residual model and its activation gate for shadow predictions.
+
 """Wearable residual model and its activation gate (goal 6).
 
 The model predicts how far a user's next lab lands from the stage below it, on the

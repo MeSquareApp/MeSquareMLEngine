@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Simulated repeat labs used to judge the lab personalization stage.
+
 """Simulated repeat labs to judge the lab stage before real repeat labs exist.
 
 NHANES has one visit per person, so a person's measured value stands in for their

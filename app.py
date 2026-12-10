@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# FastAPI service exposing population /v1/predict and /v1/twin/state endpoints.
+
 """FastAPI service: population predictions and the cardio digital twin state."""
 
 from collections.abc import AsyncIterator

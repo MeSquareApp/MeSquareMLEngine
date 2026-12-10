@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Lab-anchored bands, real-change detection (RCV), and anchor resets.
+
 """Lab-anchored bands, real-change detection, and anchor resets.
 
 Stage 1 (first lab): the band is centred on the latest measured lab. Its width is

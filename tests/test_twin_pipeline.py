@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Unit tests for digital twin state assembly and staging.
+
 from dataclasses import replace
 from datetime import timedelta
 

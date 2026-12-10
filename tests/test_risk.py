@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Unit tests for PREVENT risk assembly and risk-basis classification.
+
 import pytest
 
 from src.components.risk import (

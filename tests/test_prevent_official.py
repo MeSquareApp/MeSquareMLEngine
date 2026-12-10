@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Integration tests against the installed official AHAprevent R package.
+
 """Integration tests against the installed official AHAprevent R package.
 
 They skip when R or the package is missing. Unit tests with a mocked R call live in

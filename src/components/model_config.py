@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Shared config for the quantile biomarker models: targets, features, quantiles.
+
 """Shared config for quantile biomarker models (training and inference)."""
 
 from __future__ import annotations

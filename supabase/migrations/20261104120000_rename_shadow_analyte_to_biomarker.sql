@@ -1,3 +1,6 @@
+-- The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+-- Migration: rename shadow_predictions.analyte to biomarker.
+
 -- Align shadow_predictions with the engine contract: analyte -> biomarker.
 
 ALTER TABLE ml.shadow_predictions

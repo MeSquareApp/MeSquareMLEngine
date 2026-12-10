@@ -8,7 +8,17 @@ Quantile biomarker prediction service for MeSquare. Trains LightGBM quantile mod
 uv sync
 ```
 
-Copy `.env` with at least `DATABASE_URL` (and `NHANES_STORAGE_BASE_URL` for ingest). Prediction serving only needs trained artifacts under `artifacts/quantile/`.
+Create `.env` with at least `DATABASE_URL` (and `NHANES_STORAGE_BASE_URL` for ingest). Prediction serving only needs trained artifacts under `artifacts/quantile/`.
+
+## Import NHANES data
+
+Uses the same `DATABASE_URL` as MeSquareBE. This downloads the public NHANES `.xpt` files, reads them with pyreadstat, and loads one table per file into the `nhanes` schema. App tables stay in `public`.
+
+After the raw load, the pipeline verifies the codebook row counts, builds temporary patient-feature tables, and stores `ml.cardiovascular_training`. Those temporary tables are dropped at the end of that load. Training code should read `ml.cardiovascular_training` and never the `.xpt` files. Schema creation lives in `supabase/migrations` and is applied once by the Supabase CLI. Raw table columns come from the XPT files, so the pipeline creates those tables itself.
+
+```bash
+uv run python upload_data.py
+```
 
 ## Run
 
@@ -41,6 +51,8 @@ uv run pytest
 
 Unit tests mock external dependencies such as R, the model files and the database. `tests/test_prevent_official.py` runs against the installed AHAprevent R package and skips when it is missing.
 
+See [tests/README.md](tests/README.md) for the full testing documentation: how the test infrastructure works, execution steps, and the expected output/behavior of every test.
+
 Lint, format and type-check before committing (see `Claude.md`):
 
 ```bash
@@ -51,16 +63,6 @@ Notebooks need a Jupyter kernel in `.venv`. It isn't a project requirement:
 
 ```bash
 uv pip install ipykernel ipywidgets
-```
-
-## Import NHANES data
-
-Uses the same `DATABASE_URL` as MeSquareBE. This downloads the public NHANES `.xpt` files, reads them with pyreadstat, and loads one table per file into the `nhanes` schema. App tables stay in `public`.
-
-After the raw load, the pipeline verifies the codebook row counts, builds temporary patient-feature tables, and stores `ml.cardiovascular_training`. Those temporary tables are dropped at the end of that load. Training code should read `ml.cardiovascular_training` and never the `.xpt` files. Schema creation lives in `supabase/migrations` and is applied once by the Supabase CLI. Raw table columns come from the XPT files, so the pipeline creates those tables itself.
-
-```bash
-uv run python upload_data.py
 ```
 
 ## Train models

@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Unit tests for wearable feature window summaries.
+
 from datetime import UTC, date, datetime, timedelta
 
 import numpy as np

@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Offline training of the quantile biomarker models and bundle creation.
+
 """Offline training for quantile biomarker models."""
 
 from __future__ import annotations

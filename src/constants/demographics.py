@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# NHANES demographic codes (sex, ethnicity) used by the quantile models.
+
 """NHANES demographic codes used by the quantile models."""
 
 from __future__ import annotations
