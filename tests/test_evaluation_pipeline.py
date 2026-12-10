@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Tests for the lab-stage evaluation and activation registry writing.
+
 from config.settings import Settings
 from src.components.personalization.activation import load_registry
 from src.pipeline.evaluation_pipeline import evaluate_lab_stage, held_out_rows

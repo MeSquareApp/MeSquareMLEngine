@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Digital twin state: personalized bands per biomarker plus a PREVENT risk response.
+
 """Digital twin state: personalized bands per biomarker plus a PREVENT risk response.
 
 Stages, per biomarker (see the activation registry for what may be served):

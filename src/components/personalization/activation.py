@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Activation registry deciding which personalization stage may be served per biomarker.
+
 """Which personalization stages may be served, per biomarker ("never worse").
 
 A stage is served only after it beat the stage below it on evaluation. The lab stage

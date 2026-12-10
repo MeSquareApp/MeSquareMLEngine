@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Subgroup-aware Mondrian conformal calibration of the p10-p90 interval.
+
 """Subgroup-aware calibration of the p10-p90 interval (goal 4: fair across groups).
 
 Each row belongs to a calibration group: sex x age band. Conformalized quantile

@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Logger factory that writes INFO lines to stderr.
+
 """Build loggers that write once to stderr."""
 
 import logging

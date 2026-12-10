@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Unit tests for the activation registry validation rules.
+
 import pytest
 
 from src.components.personalization.activation import (

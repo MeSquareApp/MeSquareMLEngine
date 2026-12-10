@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Survey-weighted evaluation helpers for quantile regression models.
+
 """Survey-weighted evaluation helpers for quantile regression models."""
 
 from __future__ import annotations

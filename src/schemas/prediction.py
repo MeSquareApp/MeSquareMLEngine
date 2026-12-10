@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Request and response schemas for quantile biomarker prediction.
+
 """Request and response schemas for quantile biomarker prediction."""
 
 from __future__ import annotations

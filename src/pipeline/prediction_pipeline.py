@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Online population prediction using a trained quantile model bundle.
+
 """Online prediction for quantile biomarker models."""
 
 from __future__ import annotations

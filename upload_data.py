@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# CLI entry point: reload NHANES cycle L files into Postgres.
+
 """Reload NHANES cycle L into Postgres."""
 
 from src.pipeline.ingest_pipeline import load_nhanes

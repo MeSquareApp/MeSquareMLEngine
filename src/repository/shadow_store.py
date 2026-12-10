@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Write wearable shadow predictions to ml.shadow_predictions.
+
 """Write shadow predictions to ml.shadow_predictions.
 
 The backend calls /v1/twin/state nightly after each wearable sync, with a user_id.

@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# LightGBM quantile model training and cross-validation.
+
 """LightGBM quantile model training and cross-validation."""
 
 from __future__ import annotations

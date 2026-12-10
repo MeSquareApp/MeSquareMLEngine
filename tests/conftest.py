@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Shared fixtures: synthetic training data, tiny bundles, stubs, and record builders.
+
 """Shared fixtures for quantile prediction tests."""
 
 from __future__ import annotations

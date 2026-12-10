@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Canonical biomarker catalog: names, units, aliases, and plausible ranges.
+
 """Canonical biomarkers and wearable metrics: names, units, aliases, plausible ranges.
 
 One table serves lab ingestion, wearable ingestion and the training outlier rule, so

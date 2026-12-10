@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# CLI entry point: simulate repeat labs and write config/activation.json.
+
 """Simulate repeat labs, judge the lab stage, and write config/activation.json."""
 
 from src.pipeline.evaluation_pipeline import evaluate_lab_stage

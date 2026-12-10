@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Small helpers shared by the ingest path (SQL identifier safety).
+
 """Small helpers shared by the ingest path."""
 
 import re

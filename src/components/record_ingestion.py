@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Validate and normalize lab and wearable records into one canonical shape.
+
 """Ingest extracted lab results and wearable daily summaries in one record shape.
 
 Every record looks like::

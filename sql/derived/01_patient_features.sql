@@ -1,3 +1,6 @@
+-- The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+-- Temporary patient-feature tables used to build ml.cardiovascular_training.
+
 -- Temporary patient-feature tables. They exist only while ml.cardiovascular_training is built.
 -- ON COMMIT DROP removes them when that transaction commits.
 

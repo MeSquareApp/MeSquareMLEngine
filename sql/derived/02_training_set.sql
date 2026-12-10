@@ -1,3 +1,6 @@
+-- The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+-- Creates and fills the ml.cardiovascular_training training table.
+
 -- ml.cardiovascular_training. The pipeline re-runs this after 01_patient_features.sql.
 -- The table is dropped, created, then filled. A second run replaces the rows.
 

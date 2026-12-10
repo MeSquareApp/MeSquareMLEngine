@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Read and write NHANES tables in Postgres via SQLAlchemy/psycopg.
+
 """Read and write NHANES tables in Postgres."""
 
 from pathlib import Path

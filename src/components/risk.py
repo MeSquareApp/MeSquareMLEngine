@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# PREVENT risk response built from the best available measured, reported, or predicted inputs.
+
 """Cardiovascular risk response: official PREVENT on the best available inputs.
 
 Each PREVENT input is measured (a lab or reading), reported (the profile), or

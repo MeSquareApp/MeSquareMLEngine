@@ -1,3 +1,6 @@
+# The following file was generated with the assistance of Claude (version Fable 5, Anthropic, 2026).
+# Environment settings read from .env, including the Postgres connection URL.
+
 """Environment settings, read from .env at the project root."""
 
 from pathlib import Path
